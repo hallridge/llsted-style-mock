@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Profile · Llsted style mock</title>
+<link rel="stylesheet" href="llsted-app.css">
+<link rel="stylesheet" href="mock-shell.css">
+</head>
+<body>
+<div class="ll-page">
+<div class="mock-note">Style mock for review · not the live app · no real holdings</div>
+
+<header class="ll-header"><div class="ll-wrap">
+  <a class="ll-brand" href="desk.html"><i></i>Llsted</a>
+  <nav class="ll-nav"><a href="desk.html">Desk</a><a href="company.html">Companies</a><a aria-disabled="true">Ledger</a><a aria-disabled="true">Mentor</a></nav>
+  <div class="ll-header-end">
+    <div class="ll-search">Search companies or tickers<kbd>/</kbd></div>
+    <button class="search-btn" type="button" aria-label="Search" tabindex="-1">⌕</button>
+    <details class="ll-menu-wrap">
+      <summary class="ll-avatar" aria-label="Account menu">BH</summary>
+      <div class="ll-menu">
+        <a href="profile.html">Profile</a>
+        <a href="profile.html#billing">Billing</a>
+        <a href="profile.html#journals">Snapshot journals</a>
+        <span class="off">Support</span>
+        <div class="sep"></div>
+        <span class="off">Log out</span>
+      </div>
+    </details>
+  </div>
+</div></header>
+
+<main class="ll-main">
+<div class="ll-wrap">
+  <div class="read" style="padding-top:8px">
+    <div class="ll-kicker">Account</div>
+    <h1 class="ll-h1" style="margin-top:6px;margin-bottom:32px">My Profile</h1>
+    <div class="stack">
+      <section>
+        <h2 class="ll-h2" style="margin-bottom:16px">Your details</h2>
+        <div class="stack" style="gap:16px">
+          <div class="ll-field">
+            <label class="ll-label" for="name">Full name</label>
+            <input class="ll-input" id="name" type="text" autocomplete="name">
+          </div>
+          <div class="ll-field">
+            <label class="ll-label" for="email">Email</label>
+            <input class="ll-input" id="email" type="email" autocomplete="email">
+            <div class="ll-help">Used to sign in and for filing alerts you turn on.</div>
+          </div>
+          <button class="ll-btn ll-btn-primary" type="button">Save details</button>
+        </div>
+      </section>
+      <section>
+        <h2 class="ll-h2" style="margin-bottom:16px">Password</h2>
+        <div class="stack" style="gap:16px">
+          <div class="ll-field">
+            <label class="ll-label" for="current">Current password</label>
+            <input class="ll-input" id="current" type="password" autocomplete="current-password">
+          </div>
+          <div class="ll-field">
+            <label class="ll-label" for="newpw">New password</label>
+            <input class="ll-input" id="newpw" type="password" autocomplete="new-password">
+            <div class="ll-help">Use at least 12 characters.</div>
+          </div>
+          <button class="ll-btn ll-btn-secondary" type="button">Update password</button>
+        </div>
+      </section>
+      <section id="billing">
+        <h2 class="ll-h2" style="margin-bottom:16px">Billing</h2>
+        <div class="ll-empty">
+          <div class="ll-empty-icon">i</div>
+          <div>
+            <div class="ll-kicker" style="margin-bottom:4px">Teach</div>
+            <h4>Statements will show here</h4>
+            <p class="ll-small">This style mock does not load a live bill. On the real account page, invoices and the payment method sit in this 720px column.</p>
+          </div>
+        </div>
+      </section>
+      <section id="journals">
+        <h2 class="ll-h2" style="margin-bottom:16px">Snapshot journals</h2>
+        <div class="ll-empty">
+          <div class="ll-empty-icon">＋</div>
+          <div>
+            <div class="ll-kicker" style="margin-bottom:4px">Act</div>
+            <h4>No snapshots on this book yet</h4>
+            <p class="ll-small">A journal entry is a dated note on a company, not a price log. Add one from a company page.</p>
+            <a class="ll-btn ll-btn-quiet ll-btn-sm" href="company.html">See the note field on the example company →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="ll-appfoot"><div class="ll-wrap">
+  <span>Llsted Research Desk · research software, not investment advice</span>
+  <span style="margin-left:auto">S.I.F.T. methodology</span>
+  <span>Terms</span>
+  <span>Privacy</span>
+  <span>Support</span>
+</div></footer>
+<nav class="ll-tabbar"><a href="desk.html">Desk</a><a href="company.html">Companies</a><a aria-disabled="true">Ledger</a><a aria-disabled="true">Mentor</a></nav>
+</div>
+</body>
+</html>
